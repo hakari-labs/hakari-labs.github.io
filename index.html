@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>hakari-labs | 現場の困り事を AI で解き、結果を正直に測る</title>
+<meta name="description" content="大手メーカーで製造の現場 2 年・研究開発 5 年。現場の困り事を AI で減らすために個人で作った 3 つの作品と、測った結果をまとめた頁です。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="現場の困り事を、AI で解く。結果は、正直に測る。">
+<meta property="og:description" content="製造の現場 2 年・研究開発 5 年。個人で作った 3 つの作品と、測った結果。">
+<meta property="og:url" content="https://hakari-labs.github.io/">
+<meta property="og:image" content="https://hakari-labs.github.io/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23171614'/%3E%3Cpath d='M6 9v14M11 16v7M16 12v11M21 16v7' stroke='%23fbfaf7' stroke-width='2'/%3E%3Ccircle cx='26' cy='12' r='3' fill='%23ff7350'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/hakari-mincho-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hakari-sans-jp-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#works">作品へ進む</a>
+
+<header class="mast wrap">
+  <div class="mast-top">
+    <p class="over"><span>hakari-labs</span><span>個人開発の作品集</span><span class="num">2026 年 11 月</span></p>
+    <nav class="nav" aria-label="この頁の中">
+      <a href="#works">作品</a>
+      <a href="#way">進め方</a>
+      <a href="#tech">技術の記事</a>
+      <a href="https://github.com/hakari-labs">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero wrap" aria-labelledby="top-title">
+  <p class="kicker">大手メーカーで、製造の現場 2 年・研究開発 5 年</p>
+  <h1 id="top-title">
+    <span class="line"><span class="in"><span class="seg">現場の困り事を、</span><span class="seg">AI で解く。</span></span></span>
+    <span class="line"><span class="in"><span class="seg">結果は、</span><span class="seg">正直に測る。</span></span></span>
+  </h1>
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="lead">現場では「答えは昔の記録やマニュアルに書いてあるのに、要る時に見つからない」場面を何度も見てきました。担当者が辞めると、なぜその設定にしたのかという理由も一緒に消えてしまいます。</p>
+      <p class="lead">この困り事を AI で減らしたいと考え、2026 年 11 月に個人で 3 つの作品を作り、公開しました。3 つとも「AI の答えをどこまで信じてよいか」を数字で測り、<b>うまくいかなかった結果も隠さずに載せています。</b></p>
+      <dl class="figures">
+        <div><dt>作った作品</dt><dd><b>3</b>つ</dd></div>
+        <div><dt>かけた日数</dt><dd><span class="pre">約</span><b>4</b>日</dd></div>
+        <div><dt>かかった費用</dt><dd><b>0</b>円</dd></div>
+      </dl>
+    </div>
+    <figure class="art hero-art" data-rv="wipe">
+      <img src="img/gate-1672.jpg" srcset="img/gate-960.jpg 960w, img/gate-1672.jpg 1672w" sizes="(min-width:1024px) 46vw, 100vw" width="1672" height="941" alt="工場で、書類に判を押す AI のロボットを、作業服の人が腕を組んで見ている絵。奥には書類を載せた秤がある。" fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section class="works" id="works" aria-labelledby="works-title">
+  <div class="wrap">
+    <div class="sec-head split">
+      <h2 id="works-title">3 つの作品</h2>
+      <div class="cap">
+        <p>どれも、職場で実際に起きる場面から作りました。測った結果は、うまくいった事と届かなかった事を並べて書いています。</p>
+        <p class="legend"><span><i class="m ok"></i>うまくいった事</span><span><i class="m ng"></i>届かなかった事</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 01 -->
+  <article class="work w1 wrap" id="maint" aria-labelledby="w1-title">
+    <header class="work-head">
+      <p class="no num">01</p>
+      <h3 id="w1-title">設備保全の AI</h3>
+      <p class="what">設備が止まった時に、マニュアルから原因の候補を探す</p>
+    </header>
+    <div class="work-main">
+      <figure class="art" data-rv="wipe">
+        <img src="img/night-1672.jpg" srcset="img/night-960.jpg 960w, img/night-1672.jpg 1672w" sizes="(min-width:1024px) 56vw, 100vw" width="1672" height="941" loading="lazy" alt="夜の工場で、ヘルメットの担当者が懐中電灯で分厚いマニュアルを照らしている絵。宙に浮いた頁の印の付いた行が、設備の部品と線でつながっている。">
+      </figure>
+      <div class="story" data-rv="up">
+        <p class="label">だれの困り事か</p>
+        <p class="voice"><span class="ph">夜中に設備が止まり、</span><span class="ph">英語の分厚い</span><span class="ph">マニュアルを</span><span class="ph">めくっている</span><span class="ph">保全の担当者。</span></p>
+        <p class="label">作った物</p>
+        <p class="made">症状を日本語で聞くと、英語のマニュアル (約 3,500 頁) から原因の候補を探し、その頁と原文を付けて返します。原文を付けたのは、担当者が自分の目で確かめられるようにするためです。</p>
+        <p class="go-wrap"><a class="go" href="https://hakari-labs.github.io/maint-agent/">動く見本を見る<span aria-hidden="true">→</span></a><span class="url">hakari-labs.github.io/maint-agent</span></p>
+      </div>
+    </div>
+    <div class="work-sub">
+      <figure class="spec" data-rv="up">
+        <figcaption><b>見本</b>実際の問いと、返ってきた答え (抜き出し)</figcaption>
+        <div class="ask">
+          <span class="tag">問い</span>
+          <p>10kWディーゼル発電機セット（タクティカル・スキッド搭載型）で、周波数計（M3）の針が振れません。原因として何が考えられ、どこを点検すればよいですか？</p>
+        </div>
+        <ol class="answers">
+          <li><span class="n num">1</span><div><p class="cause">変圧器 T1 または T2 の不良</p><p class="src"><span class="pg num">51 頁</span><q lang="en">Check transformers T1 and T2</q></p></div></li>
+          <li><span class="n num">2</span><div><p class="cause">周波数計 M3 本体の不良</p><p class="src"><span class="pg num">51 頁</span><q lang="en">Check frequency meter and transducer</q></p></div></li>
+          <li><span class="n num">3</span><div><p class="cause">周波数変換器（トランスデューサ）A3 の不良</p><p class="src"><span class="pg num">51 頁</span><q lang="en">Replace bad meter or transducer.</q></p></div></li>
+        </ol>
+        <p class="spec-note">原因の候補ごとに、マニュアルの頁と原文が付きます。</p>
+      </figure>
+      <div class="results" data-rv="up">
+        <div class="ruler" aria-hidden="true"></div>
+        <p class="res-label">測った結果</p>
+        <div class="res ok">
+          <p class="val"><b>1.9</b><small>%</small></p>
+          <div class="txt">
+            <h4><i class="m ok" aria-hidden="true"></i><span class="vh">うまくいった事: </span>ありもしない引用を作る間違い</h4>
+            <p>起きた割合は 1.9%。機械で原文と照らし合わせて、全て直せました。</p>
+          </div>
+        </div>
+        <div class="res ng">
+          <p class="val word">届かず</p>
+          <div class="txt">
+            <h4><i class="m ng" aria-hidden="true"></i><span class="vh">届かなかった事: </span>原文に無い事まで言い切る間違い</h4>
+            <p>目標まで減らせませんでした。その結果も、そのまま公開しています。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 02 -->
+  <article class="work w2 wrap" id="gateledger" aria-labelledby="w2-title">
+    <header class="work-head">
+      <p class="no num">02</p>
+      <h3 id="w2-title">gateledger <span class="sub">AI の記録の部品</span></h3>
+      <p class="what">AI の合否の判定と費用を、1 回ずつ記録する</p>
+    </header>
+    <div class="work-main">
+      <figure class="art" data-rv="wipe">
+        <img src="img/receipt-1672.jpg" srcset="img/receipt-960.jpg 960w, img/receipt-1672.jpg 1672w" sizes="(min-width:1024px) 56vw, 100vw" width="1672" height="941" loading="lazy" alt="夕暮れの丘で、並んだ機械から長いレシートのような記録の紙が流れ出ている絵。手前の人が虫眼鏡でその紙を確かめ、奥の見張り台から別の人が眺めている。">
+      </figure>
+      <div class="story" data-rv="up">
+        <p class="label">だれの困り事か</p>
+        <p class="voice"><span class="ph">「AI の請求が</span><span class="ph gap">先月の倍。</span><span class="ph">何に払ったか</span><span class="ph">分からない」と</span><span class="ph">困る管理職。</span></p>
+        <p class="label">作った物</p>
+        <p class="made">AI を呼ぶたびに「なぜ呼んだか・いくらか・合否」を 1 行ずつ残す部品です。誰でも無料で入れられる形で公開しています。</p>
+        <p class="go-wrap"><a class="go" href="https://github.com/hakari-labs/gateledger">公開している部品を見る<span aria-hidden="true">→</span></a><span class="url">github.com/hakari-labs/gateledger</span></p>
+      </div>
+    </div>
+    <div class="work-sub">
+      <figure class="spec receipt" data-rv="up">
+        <figcaption><b>見本</b>上の設備保全の AI が、1 問に答えた時の記録</figcaption>
+        <table>
+          <thead><tr><th scope="col">なぜ呼んだか</th><th scope="col" class="r">いくらか</th><th scope="col" class="r">合否</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">問いを整えて、調べる</th><td class="num">$0.0614</td><td>合格</td></tr>
+            <tr class="fail"><th scope="row">回答を書く<span class="why">引用の 1 つが原文に無かった</span></th><td class="num">$0.0616</td><td><b>不合格</b></td></tr>
+            <tr class="redo"><th scope="row">回答を書き直す<i>やり直し</i></th><td class="num">$0.0562</td><td>合格</td></tr>
+            <tr><th scope="row">回答を採点する</th><td class="num">$0.0330</td><td class="dim">記録のみ</td></tr>
+            <tr class="redo"><th scope="row">採点し直す<i>やり直し</i></th><td class="num">$0.0267</td><td class="dim">記録のみ</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th scope="row">合計</th><td class="num">$0.2389</td><td></td></tr>
+            <tr class="redo"><th scope="row">うち、やり直しに払った分</th><td class="num">$0.0829</td><td></td></tr>
+          </tfoot>
+        </table>
+        <p class="spec-note">金額は、公開されている料金表から計算した値です。実際の支払いは 0 円でした。</p>
+      </figure>
+      <div class="results" data-rv="up">
+        <div class="ruler" aria-hidden="true"></div>
+        <p class="res-label">測った結果<span>わざと 4 通りに壊して、劣化に気付くかを試しました</span></p>
+        <div class="res ok">
+          <p class="val"><b>3</b><small>/ 4 通り</small><span class="pips" aria-hidden="true"><i></i><i></i><i></i><i class="off"></i></span></p>
+          <div class="txt">
+            <h4><i class="m ok" aria-hidden="true"></i><span class="vh">うまくいった事: </span>劣化に気付いた</h4>
+            <p>4 通りのうち 3 通りの劣化に、自動で気付きました。</p>
+          </div>
+        </div>
+        <div class="res ng">
+          <p class="val ink"><b>1</b><small>/ 4 通り</small></p>
+          <div class="txt">
+            <h4><i class="m ng" aria-hidden="true"></i><span class="vh">届かなかった事: </span>残りの 1 通り</h4>
+            <p>気付けませんでした。どの壊し方だったかは、技術の記事に書いています。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <!-- 03 -->
+  <article class="work w3 wrap" id="map" aria-labelledby="w3-title">
+    <header class="work-head">
+      <p class="no num">03</p>
+      <h3 id="w3-title">化合物半導体の勢力図</h3>
+      <p class="what">前からいる会社と、新しく入ってきた会社を 1 枚の図に</p>
+    </header>
+    <figure class="plate" data-rv="up">
+      <a href="https://hakari-labs.github.io/materials-map/" aria-label="化合物半導体の勢力図を開く">
+        <picture>
+          <source media="(max-width:719px) and (prefers-color-scheme:dark)" srcset="img/map-dark-tall.png" width="1170" height="702">
+          <source media="(max-width:719px)" srcset="img/map-light-tall.png" width="1170" height="702">
+          <source media="(prefers-color-scheme:dark)" srcset="img/map-dark-wide.png" width="2688" height="1170">
+          <img src="img/map-light-wide.png" width="2688" height="1170" loading="lazy" alt="勢力図の一部。窒化ガリウムの行で、会社 1 社が泡 1 つになって並ぶ。左の灰色が 2020 年以降の出願が無い会社、中央の黒が前からいて今も出願している会社、右の朱色が 2020 年以降に入ってきた会社。">
+        </picture>
+      </a>
+      <figcaption>公開している図の一部です。会社 1 社が泡 1 つ。朱色が、2020 年以降に入ってきた会社です。</figcaption>
+    </figure>
+    <div class="work-sub">
+      <div class="story" data-rv="up">
+        <p class="label">だれの困り事か</p>
+        <p class="voice"><span class="ph">材料や装置を売る</span><span class="ph">営業が、</span><span class="ph">次にどの会社を</span><span class="ph">訪ねるか</span><span class="ph">決められない。</span></p>
+        <p class="label">作った物</p>
+        <p class="made">米国の特許約 3 万件から、化合物半導体の分野の 2,680 社を 1 枚の図にした頁です。前からいる会社と、新しく入ってきた会社が見分けられます。</p>
+        <p class="go-wrap"><a class="go" href="https://hakari-labs.github.io/materials-map/">勢力図を開く<span aria-hidden="true">→</span></a><span class="url">hakari-labs.github.io/materials-map</span></p>
+      </div>
+      <div class="results" data-rv="up">
+        <div class="ruler" aria-hidden="true"></div>
+        <p class="res-label">測った結果<span>米国の特許 約 3 万件・2,680 社から</span></p>
+        <div class="res ok">
+          <p class="val"><b>480</b><small>社</small></p>
+          <div class="txt">
+            <h4><i class="m ok" aria-hidden="true"></i><span class="vh">うまくいった事: </span>新しく入ってきた会社が、一目で分かる</h4>
+            <p>2020 年以降に新しく入ってきた会社は 480 社。前からいる会社と分けて並べました。</p>
+          </div>
+        </div>
+        <div class="res ng">
+          <p class="val word">載せず</p>
+          <div class="txt">
+            <h4><i class="m ng" aria-hidden="true"></i><span class="vh">届かなかった事: </span>将来の予測は、当たらなかった</h4>
+            <p>予測も試しましたが、当たらなかったので、頁には載せていません。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section class="way wrap" id="way" aria-labelledby="way-title">
+  <div class="sec-head split">
+    <h2 id="way-title">進め方</h2>
+    <div class="cap"><p>3 つの作品に共通する進め方です。</p></div>
+  </div>
+  <ol class="ways">
+    <li data-rv="up">
+      <span class="k" aria-hidden="true">1</span>
+      <h3>現場の困り事から始める</h3>
+      <p>作品はどれも「夜中に設備が止まり、マニュアルの中の答えが見つからない」のような、実際の職場で起きる場面から作りました。</p>
+    </li>
+    <li data-rv="up">
+      <span class="k" aria-hidden="true">2</span>
+      <h3>数字で確かめ、悪い結果も出す</h3>
+      <p>AI がありもしない引用を作る間違いは、機械で照らし合わせて全て直せました。一方、原文に書いていない事まで言い切ってしまう間違いは、目標まで減らせませんでした。それも含めて公開しています。</p>
+    </li>
+    <li data-rv="up">
+      <span class="k" aria-hidden="true">3</span>
+      <h3>AI に作業を任せて、速く作る</h3>
+      <p>プログラムを書く作業は AI (Claude Code) に任せ、何を作るか・どこまでの品質で出すか・出来上がりの確認は自分で行いました。3 つの作品を約 4 日で作り、かかった費用は 0 円です。</p>
+    </li>
+  </ol>
+
+  <div class="qa">
+    <h2 class="qa-title">よく聞かれる事</h2>
+    <dl>
+      <div data-rv="up">
+        <dt>AI に作らせたのですか。</dt>
+        <dd>プログラムを書く作業は AI に任せました。何を作るか、どの品質で出すか、どの AI に何を任せるか、出来上がりが正しいかの確認は自分でしています。任せた事は作品の説明にも書いてあります。</dd>
+      </div>
+      <div data-rv="up">
+        <dt>本業の何に役立ちますか。</dt>
+        <dd>職場に残る昔の記録を、AI が引ける形にしたいと考えています。今回は社内の資料を使わず、公開されている文書で、答えに出典を付けて人が確かめられる所までを作りました。</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="creed" aria-label="大事にしている事">
+  <div class="wrap">
+    <p class="big" data-rv="up"><span class="ph">業務で AI を</span><span class="ph">使う時に</span><span class="ph">一番怖いのは、</span><br class="pc"><em><span class="ph">もっともらしい</span><span class="ph">間違いを</span></em><span class="ph">信じてしまう</span><span class="ph">事です。</span></p>
+    <p class="after" data-rv="up">だから、どこまで信じてよいかを正直に示す事を大事にしています。製造の現場を知る立場から、AI を実際の業務に入れていく仕事に就きたいと考えています。</p>
+  </div>
+</section>
+
+<section class="tech wrap" id="tech" aria-labelledby="tech-title">
+  <div class="sec-head split">
+    <h2 id="tech-title">エンジニアの方へ</h2>
+    <div class="cap"><p>測り方、数字の区間、届かなかった理由は、記事とリポジトリに書いてあります。ここから先は技術の言葉で書いた物です。</p></div>
+  </div>
+  <div class="tech-cols">
+    <div>
+      <h3 class="list-title">技術の記事 <span>Zenn・3 本</span></h3>
+      <ul class="links">
+        <li><a href="https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types"><span class="t">設備保全マニュアルの RAG で、幻覚率を 4 つに分けて測った</span><span class="d">機械で消せた物と、消せなかった物</span><span class="ar" aria-hidden="true">→</span></a></li>
+        <li><a href="https://zenn.dev/hakari_labs/articles/llm-judge-authority-receipts"><span class="t">LLM の採点役に、止める権限を与えてよいか</span><span class="d">一致の測り方と、判定の「受領記録」という考え方</span><span class="ar" aria-hidden="true">→</span></a></li>
+        <li><a href="https://zenn.dev/hakari_labs/articles/llm-cost-receipts-drift-watch"><span class="t">多段の LLM パイプラインで「やり直しに払った金額」を出す</span><span class="d">理由つきの料金記録と、わざと壊して確かめた劣化の検知</span><span class="ar" aria-hidden="true">→</span></a></li>
+      </ul>
+    </div>
+    <div>
+      <h3 class="list-title">コード <span>GitHub</span></h3>
+      <ul class="links code">
+        <li><a href="https://github.com/hakari-labs/maint-agent"><span class="t num">hakari-labs/maint-agent</span><span class="d">設備保全の AI。コードと評価レポート</span><span class="ar" aria-hidden="true">→</span></a></li>
+        <li><a href="https://github.com/hakari-labs/gateledger"><span class="t num">hakari-labs/gateledger</span><span class="d">AI の記録の部品。<code>pip install gateledger</code> で入ります</span><span class="ar" aria-hidden="true">→</span></a></li>
+        <li><a href="https://github.com/hakari-labs/materials-map"><span class="t num">hakari-labs/materials-map</span><span class="d">化合物半導体の勢力図。コードと評価の数字</span><span class="ar" aria-hidden="true">→</span></a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot wrap">
+  <div class="foot-in">
+    <p class="over"><span>hakari-labs</span></p>
+    <p class="fine">この頁の数字は、各作品の説明と技術の記事から取りました (2026 年 11 月 30 日時点)。</p>
+    <p class="fine">書体は IBM Plex Sans JP・IBM Plex Mono・Shippori Mincho を、この頁で使う字だけに絞って置いています (<a href="fonts/LICENSE.txt">SIL Open Font License 1.1</a>)。</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
