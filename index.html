@@ -83,7 +83,7 @@
         <p class="label">だれの困りごとか</p>
         <p class="voice"><span class="ph">夜中に設備が止まり、</span><span class="ph">英語の分厚い</span><span class="ph">マニュアルを</span><span class="ph">めくっている</span><span class="ph">保全の担当者。</span></p>
         <p class="label">作ったもの</p>
-        <p class="made">症状を日本語で聞くと、英語のマニュアル（約3,500ページ）から原因の候補を探し、該当ページと原文を付けて返します。担当者が自分の目で確かめられるようにするためです。</p>
+        <p class="made">症状を日本語で聞くと、英語のマニュアル（約3,500ページ）から、開くべきページを原文つきで教えます。原因の候補ごとにページと原文が付くので、担当者が自分の目で確かめられます。</p>
         <p class="go-wrap"><a class="go" href="https://hakari-labs.github.io/maint-agent/">動く見本を見る<span aria-hidden="true">→</span></a><span class="url">hakari-labs.github.io/maint-agent</span></p>
       </div>
     </div>
@@ -104,6 +104,13 @@
       <div class="results" data-rv="up">
         <div class="ruler" aria-hidden="true"></div>
         <p class="res-label">測った結果</p>
+        <div class="res ok">
+          <p class="val"><b>90</b><small>%</small></p>
+          <div class="txt">
+            <h4><i class="m ok" aria-hidden="true"></i><span class="vh">うまくいったこと: </span>症状に合うページを引けた</h4>
+            <p>答えのページが分かっている120問で、正しいページが候補の上位3つに入ったのは90.0%。10問中9問でした。</p>
+          </div>
+        </div>
         <div class="res ok">
           <p class="val"><b>1.9</b><small>%</small></p>
           <div class="txt">
@@ -283,7 +290,7 @@
     <div>
       <h3 class="list-title">技術記事 <span>Zenn・4本</span></h3>
       <ul class="links">
-        <li><a href="https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types"><span class="t">設備保全マニュアルを引くRAGの間違いを4種類に分けて測ってみた</span><span class="d">機械で消せた幻覚と、消せなかった幻覚</span><span class="ar" aria-hidden="true">→</span></a></li>
+        <li><a href="https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types"><span class="t">英語マニュアルの該当ページを10問中9問で出せた：設備保全のRAGと、消せなかった間違い</span><span class="d">該当ページを引けた仕組みと、機械で消せた幻覚・消せなかった幻覚</span><span class="ar" aria-hidden="true">→</span></a></li>
         <li><a href="https://zenn.dev/hakari_labs/articles/llm-judge-authority-receipts"><span class="t">LLMの採点で処理を止めてよいか</span><span class="d">ラベルを付け直すとκは0.85から0.37に</span><span class="ar" aria-hidden="true">→</span></a></li>
         <li><a href="https://zenn.dev/hakari_labs/articles/llm-cost-receipts-drift-watch"><span class="t">LLM費用のうち「やり直し」はいくらか</span><span class="d">呼び出しごとに理由を残して測り、劣化検知はわざと壊して試した</span><span class="ar" aria-hidden="true">→</span></a></li>
         <li><a href="https://zenn.dev/hakari_labs/articles/compound-semiconductor-patent-map"><span class="t">材料を売る営業は、次にどの会社を訪ねるか</span><span class="d">特許3万件から作った化合物半導体の勢力図</span><span class="ar" aria-hidden="true">→</span></a></li>
